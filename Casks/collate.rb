@@ -1,6 +1,6 @@
 cask "collate" do
-  version "1.5.0"
-  sha256 "fd463f7b6bae497cc05f46eed26311892a4e9bcf2b63faac73b50626b847f614"
+  version "1.6.0"
+  sha256 "e12f3496f461558166a030f1d9f2985cae8205adbd36851bfcf55e7231da9cdd"
 
   url "https://github.com/Dishant1804/Collate/releases/download/v#{version}/Collate-#{version}-macos-universal.zip"
   name "Collate"
