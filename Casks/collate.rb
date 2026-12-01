@@ -5,7 +5,7 @@ cask "collate" do
   url "https://github.com/Dishant1804/Collate/releases/download/v#{version}/Collate-#{version}-macos-universal.zip"
   name "Collate"
   desc "Git diff viewer"
-  homepage "https://github.com/Dishant1804/Collate"
+  homepage "https://collate.dishant.site"
 
   livecheck do
     url :url
